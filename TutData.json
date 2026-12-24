@@ -5613,5 +5613,49 @@
                 "slug": "decal"
             }
         ]
+    },
+    {
+        "id": "stylized_eyeballs_2026",
+        "title": "Stylized Eye Shader 2026",
+        "date": "11/2026",
+        "link": "https://www.patreon.com/minionsart/posts/stylized-eye-176514321",
+        "extralink": "https://www.patreon.com/minionsart/posts/stylized-eyes-176922632",
+        "patreonlink": "",
+        "description": "A procedural stylized eyeball with radial textures",
+        "types": [
+            {
+                "slug": "shader-graph"
+            },
+            {
+                "slug": "urp"
+            }
+        ],
+        "tags": [
+            {
+                "slug": "eyes"
+            }
+        ]
+    },
+    {
+        "id": "stylized_fire_particles",
+        "title": "Stylized Fire Particles",
+        "date": "12/2026",
+        "link": "https://www.patreon.com/minionsart/posts/stylized-fire-178915993",
+        "extralink": "https://www.patreon.com/minionsart/posts/stylized-fire-179032879",
+        "patreonlink": "",
+        "description": "Fire Particles Shader with a focus on Particle Lifetime",
+        "types": [
+            {
+                "slug": "shader-graph"
+            },
+            {
+                "slug": "urp"
+            }
+        ],
+        "tags": [
+            {
+                "slug": "fire"
+            }
+        ]
     }
 ]
